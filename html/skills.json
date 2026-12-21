@@ -1,0 +1,38 @@
+[
+    {
+        "name": "HTML",
+        "skill0": "Semantic HTML",
+        "evaluationSkiil0": "95%",
+        "skill1": "forms & Html",
+        "evaluationSkiil1": "92%",
+        "skill2": "Accessibility",
+        "evaluationSkiil2": "88%",
+        "skill3": "SEO Stracture",
+        "evaluationSkiil3": "90%",
+        "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+    },
+    {
+        "name": "CSS",
+        "skill0": "Flexbox & Grid",
+        "evaluationSkiil0": "95%",
+        "skill1": "Responsive Design",
+        "evaluationSkiil1": "93%",
+        "skill2": "Animation & Transition",
+        "evaluationSkiil2": "98%",
+        "skill3": "sass/SCSS",
+        "evaluationSkiil3": "85%",
+        "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+    },
+    {
+        "name": "JS",
+        "skill0": "ES6 + syntax",
+        "evaluationSkiil0": "90%",
+        "skill1": "DOM Manipulation",
+        "evaluationSkiil1": "92%",
+        "skill2": "Async js (fetch/API)",
+        "evaluationSkiil2": "87%",
+        "skill3": "Event Hanling",
+        "evaluationSkiil3": "91%",
+        "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+    }
+]

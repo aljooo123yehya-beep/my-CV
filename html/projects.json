@@ -1,0 +1,51 @@
+[
+    {
+        "name":"Quiz APP",
+        "discription":"Interactive quiz game with instant feedback, live score, and progress bar.",
+        "skills":["Html","CSS","js"],
+        "link":"https://aljooo123yehya-beep.github.io/quiz-html/",
+        "image":"../images/quizApp.webp"
+    },
+    {
+        "name":"Guss Words",
+        "discription":"Word guessing game with six tries, instant feedback, and two hints to help.",
+        "skills":["Html","CSS","js"],
+        "link":"https://aljooo123yehya-beep.github.io/guess-words/",
+        "image":"../images/GussWords.webp"
+    },
+    {
+        "name":"Weather Cairo Now",
+        "discription":"Live Cairo weather app with real-time temperature, humidity, and wind",
+        "skills":["Html","CSS","js"],
+        "link":"https://aljooo123yehya-beep.github.io/my-Weather-app/",
+        "image":"../images/Weather App.webp"
+    },
+    {
+        "name":"My Store",
+        "discription":"Online store with product cards, add to cart, and live total updates.",
+        "skills":["Html","CSS","js"],
+        "link":"https://aljooo123yehya-beep.github.io/my-shop/",
+        "image":"../images/MyShop.webp"
+    },
+    {
+        "name":"Aljoo World",
+        "discription":"Modern landing page with articles, gallery, and features in responsive design.",
+        "skills":["Html","CSS","js"],
+        "link":"https://aljooo123yehya-beep.github.io/aljoo-world/",
+        "image":"../images/AljooWorld.webp"
+    },
+    {
+        "name":"Kasper",
+        "discription":"Modern landing page with services, portfolio, and pricing in responsive design.",
+        "skills":["Html","CSS"],
+        "link":"https://aljooo123yehya-beep.github.io/Kaspar/",
+        "image":"../images/Kasper.webp"
+    },
+    {
+        "name":"Hangman",
+        "discription":"Interactive word guessing game with letters, categories, and wrong attempts counter.",
+        "skills":["Html","CSS","JavaScript"],
+        "link":"https://aljooo123yehya-beep.github.io/hangMan/",
+        "image":"../images/hangMan.jpeg"
+    }
+]
