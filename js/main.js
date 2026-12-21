@@ -16,7 +16,7 @@ function numberincrease(){
     }, 100);
     let myNumbersHappy=setInterval(()=>{
         myNumbersHappys.innerHTML=+myNumbersHappys.innerHTML+1
-        if(myNumbersHappys.innerHTML==="30"){
+        if(myNumbersHappys.innerHTML==="10"){
             clearInterval(myNumbersHappy)
         }
     },100)
