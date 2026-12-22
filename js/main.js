@@ -5,7 +5,7 @@ function numberincrease(){
     let myNambersyear=setInterval(()=>{
         if(myNumbersYears.innerHTML==="0"){
             clearInterval(myNambersyear)
-        myNumbersYears.innerHTML=+myNumbersYears.innerHTML+1
+            myNumbersYears.innerHTML=+myNumbersYears.innerHTML+1
         }
     },100)
     let myNamberProject=setInterval(() => {
