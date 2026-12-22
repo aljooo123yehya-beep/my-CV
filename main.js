@@ -4,7 +4,7 @@ let myNumbersHappys=document.querySelector(".body .happy");
 function numberincrease(){
     let myNambersyear=setInterval(()=>{
         myNumbersYears.innerHTML=+myNumbersYears.innerHTML+1
-        if(myNumbersYears.innerHTML==="0"){
+        if(myNumbersYears.innerHTML==="1"){
             clearInterval(myNambersyear)
         }
     },100)
@@ -16,7 +16,7 @@ function numberincrease(){
     }, 100);
     let myNumbersHappy=setInterval(()=>{
         myNumbersHappys.innerHTML=+myNumbersHappys.innerHTML+1
-        if(myNumbersHappys.innerHTML==="0"){
+        if(myNumbersHappys.innerHTML==="1"){
             clearInterval(myNumbersHappy)
         }
     },100)
