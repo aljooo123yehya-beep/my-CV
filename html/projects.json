@@ -47,5 +47,12 @@
         "skills":["Html","CSS","JavaScript"],
         "link":"https://aljooo123yehya-beep.github.io/hangMan/",
         "image":"../images/hangMan.jpeg"
+    },
+    {
+        "name":"Memory Game",
+        "discription":"Interactive card matching game with flips, moves counter, timer, and restart button.",
+        "skills":["Html","CSS","JavaScript"],
+        "link":"https://aljooo123yehya-beep.github.io/Memory-Game/",
+        "image":"../images/Memory Game.jpeg"
     }
 ]
