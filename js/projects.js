@@ -1,6 +1,6 @@
 let cards=document.querySelector(".cards");
 async function response(){
-    let myDateJson=await fetch("projects.json")
+    let myDateJson=await fetch("../html/projects.json")
     let myDate=await myDateJson.json()
     ShowDate(myDate)
 }
