@@ -54,5 +54,12 @@
         "skills":["Html","CSS","JavaScript"],
         "link":"https://aljooo123yehya-beep.github.io/Memory-Game/",
         "image":"../images/Memory Game.jpeg"
+    },
+    {
+        "name":"Clinic Booking",
+        "discription":"Doctor booking website with search, specialty filter, ratings, prices, and available time slots.",
+        "skills":["Html","CSS","JavaScript"],
+        "link":"https://aljooo123yehya-beep.github.io/Clinic/",
+        "image":"../images/Clinc.jpeg"
     }
 ]
