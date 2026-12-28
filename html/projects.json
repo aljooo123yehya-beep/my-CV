@@ -68,5 +68,12 @@
     "skills":["Html","CSS"],
     "link":"https://aljooo123yehya-beep.github.io/my-Dachboard/index.html",
     "image":"../images/Dachboard.jpeg"
+    },
+    {
+    "name":"Sakina Quran App",
+    "discription":"Quran audio app to listen to all 114 Surahs by Mishary Alafasy, with search and player.",
+    "skills":["Html","CSS","JavaScript"],
+    "link":"https://aljooo123yehya-beep.github.io/Skina/",
+    "image":"../images/Sakina.jpeg"
     }
 ]
