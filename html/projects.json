@@ -61,5 +61,12 @@
         "skills":["Html","CSS","JavaScript"],
         "link":"https://aljooo123yehya-beep.github.io/Clinic/",
         "image":"../images/Clinc.jpeg"
+    },
+    {
+    "name":"Admin Dashboard",
+    "discription":"Admin dashboard with sidebar, welcome card, quick draft, stats, and user profile section.",
+    "skills":["Html","CSS"],
+    "link":"https://aljooo123yehya-beep.github.io/my-Dachboard/index.html",
+    "image":"../images/Dachboard.jpeg"
     }
 ]
